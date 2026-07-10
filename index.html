@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Flash Calc | Scientific Calculator</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="container">
+
+        <!-- ===================== -->
+        <!-- LEFT PANEL -->
+        <!-- ===================== -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <img src="logo.png" alt="Flash Calc Logo">
+
+                <div>
+                    <h2>Flash Calc</h2>
+                    <p>Fast • Precise • Powerful</p>
+                </div>
+
+            </div>
+
+            <div class="history-box">
+
+                <div class="history-header">
+
+                    <h3>
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        History
+                    </h3>
+
+                    <button id="clearHistory">
+                        Clear
+                    </button>
+
+                </div>
+
+                <div id="historyList">
+
+                    <p class="empty-history">
+                        No calculations yet
+                    </p>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- ===================== -->
+        <!-- CALCULATOR -->
+        <!-- ===================== -->
+
+        <main class="calculator">
+
+            <!-- Top Bar -->
+
+            <div class="top-bar">
+
+                <div class="mode-buttons">
+
+                    <button id="themeToggle">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                    </button>
+
+                    <button id="degRad">
+
+                        DEG
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Display -->
+
+            <div class="display">
+
+                <input
+                    type="text"
+                    id="expression"
+                    placeholder="0"
+                    readonly>
+
+                <div id="result">
+
+                    0
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="buttons">
+
+                <!-- Row 1 -->
+
+                <button class="function">sin</button>
+
+                <button class="function">cos</button>
+
+                <button class="function">tan</button>
+
+                <button class="operator">(</button>
+
+                <button class="operator">)</button>
+
+                <button class="danger">AC</button>
+                <!-- Row 2 -->
+
+                <button class="function">log</button>
+
+                <button class="function">ln</button>
+
+                <button class="function">√</button>
+
+                <button class="function">π</button>
+
+                <button class="function">e</button>
+
+                <button class="danger">DEL</button>
+
+                <!-- Row 3 -->
+
+                <button class="function">x²</button>
+
+                <button class="function">xʸ</button>
+
+                <button class="function">!</button>
+
+                <button class="operator">%</button>
+
+                <button class="operator">±</button>
+
+                <button class="operator">÷</button>
+
+                <!-- Row 4 -->
+
+                <button class="number">7</button>
+
+                <button class="number">8</button>
+
+                <button class="number">9</button>
+
+                <button class="operator">×</button>
+
+                <button class="operator">1/x</button>
+
+                <button class="operator">⌫</button>
+
+                <!-- Row 5 -->
+
+                <button class="number">4</button>
+
+                <button class="number">5</button>
+
+                <button class="number">6</button>
+
+                <button class="operator">−</button>
+
+                <button class="operator">EXP</button>
+
+                <button class="operator">Ans</button>
+
+                <!-- Row 6 -->
+
+                <button class="number">1</button>
+
+                <button class="number">2</button>
+
+                <button class="number">3</button>
+
+                <button class="operator">+</button>
+
+                <button class="operator">(</button>
+
+                <button class="operator">)</button>
+
+                <!-- Row 7 -->
+
+                <button class="number zero">0</button>
+
+                <button class="number">.</button>
+
+                <button class="equal">=</button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
